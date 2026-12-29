@@ -1,0 +1,1 @@
+tests/mobile-periodo-inicial-fuso.spec.ts tests/mobile-acesso-imprimir.spec.ts tests/mobile-cf10-casas-decimais.spec.ts tests/mobile-fiscal-nota55.spec.ts tests/mobile-celular-fiscal-notas.spec.ts tests/mobile-fiscal-svc.spec.ts
