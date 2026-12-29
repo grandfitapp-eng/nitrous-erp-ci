@@ -1,0 +1,1 @@
+tests/mobile-recebimento-reenvio.spec.ts tests/mobile-recebimento-celular.spec.ts tests/mobile-recebimento-tolerancia.spec.ts tests/mobile-reposicao-recebimento.spec.ts tests/acesso-limite-aprovacao.spec.ts
