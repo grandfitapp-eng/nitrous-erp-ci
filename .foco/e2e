@@ -1,0 +1,1 @@
+tests/mobile-cadastros-itens.spec.ts tests/mobile-produtos-celular.spec.ts tests/mobile-sair-sem-salvar.spec.ts tests/mobile-troca-loja.spec.ts tests/mobile-produto-fornecedor.spec.ts tests/mobile-item-fotos.spec.ts tests/mobile-embalagens.spec.ts tests/itens.spec.ts
