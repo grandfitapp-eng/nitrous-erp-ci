@@ -1,0 +1,1 @@
+tests/mobile-integracoes.spec.ts tests/mobile-webhooks.spec.ts tests/mobile-resumo-diario.spec.ts tests/mobile-whatsapp-oficial.spec.ts tests/mobile-config-secoes-celular.spec.ts
