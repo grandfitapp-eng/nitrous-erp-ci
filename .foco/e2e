@@ -1,0 +1,1 @@
+tests/mobile-perda-estoque.spec.ts tests/mobile-fidelidade.spec.ts tests/conciliacao.spec.ts tests/mobile-conciliacao-lote.spec.ts tests/mobile-cel-14a-conciliacao.spec.ts tests/mobile-compra-fator.spec.ts tests/mobile-compra-custo.spec.ts tests/mobile-lotes
