@@ -1,0 +1,1 @@
+tests/mobile-campo-casca.spec.ts tests/mobile-campo-barra-total.spec.ts tests/mobile-campo-sessao-encerrada.spec.ts tests/mobile-campo-crm-f2.spec.ts tests/mobile-campo-entregas.spec.ts tests/mobile-cel07-campo-celular.spec.ts tests/mobile-estoque-celular.spec.ts tests/mobile-campo-offline.spec.ts tests/mobile-casca-celular.spec.ts
