@@ -1,0 +1,1 @@
+tests/mobile-registros-empresa.spec.ts tests/mobile-seguranca.spec.ts tests/mobile-relatorios-logs.spec.ts tests/mobile-menu.spec.ts tests/mobile-config-voltar.spec.ts tests/relatorios.spec.ts tests/mobile-relatorios.spec.ts tests/mobile-acesso-imprimir.spec.ts tests/mobile-config-central.spec.ts tests/mobile-config-celular.spec.ts tests/acesso-grupos-matriz.spec.ts
