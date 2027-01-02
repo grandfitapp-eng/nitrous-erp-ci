@@ -1,0 +1,49 @@
+.plano-pagina { min-width: 0; max-width: 760px; }
+.plano-pagina .plano-card { margin-bottom: 12px; padding: 14px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+.plano-pagina .plano-card p { margin: 6px 0 0; color: var(--text-2); font-size: 13.5px; line-height: 1.5; }
+.plano-pagina .plano-card > b { display: block; font-size: 14px; font-weight: 600; }
+.plano-pagina .plano-vencido { border-color: var(--danger); background: var(--danger-bg); }
+.plano-pagina .plano-vencido p { color: var(--text); }
+.plano-pagina .plano-linha { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 14px; padding: 8px 0; border-bottom: 1px solid var(--border); font-size: 14px; }
+.plano-pagina .plano-linha:last-of-type { border-bottom: 0; }
+.plano-pagina .plano-linha span { color: var(--text-2); }
+.plano-pagina .plano-linha small { color: var(--text-2); font-weight: 400; }
+.plano-pagina .plano-nota { margin-top: 8px; }
+/* SAAS-07: assinatura, fatura em aberto, faturas e folhas de «Meu plano». Sem movimento próprio (a folha é a do sistema). */
+.plano-pagina .plano-assinatura > .status { white-space: normal; }
+.plano-pagina .plano-dados { margin-top: 6px; }
+.plano-pagina .plano-dados .plano-linha > b { min-width: 0; margin-left: auto; text-align: right; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.plano-pagina .plano-acoes { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.plano-pagina .plano-falha { display: flex; gap: 8px; align-items: flex-start; }
+.plano-pagina .plano-faturas { margin: 20px 0 12px; min-width: 0; }
+.plano-pagina .plano-faturas h2 { margin: 0 0 8px; font-size: 16px; }
+.plano-pagina .plano-vazio { margin: 0; color: var(--text-2); }
+.plano-pagina .plano-faturas tbody tr { cursor: default; }
+.plano-pagina .plano-faturas td { padding-block: 6px; }
+.plano-pagina .plano-descricao { white-space: normal; min-width: 14ch; overflow-wrap: anywhere; }
+.plano-pagina .plano-documentos { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.plano-pagina .plano-documentos a { display: inline-flex; align-items: center; min-height: 32px; }
+:is(html[data-ui="celular"], html[data-ui="tablet"]) .plano-pagina :is(.plano-documentos a, .plano-acoes .btn) { min-height: 44px; }
+html[data-ui="celular"] .plano-pagina .plano-acoes > * { flex: 1 1 100%; justify-content: center; }
+html[data-ui="celular"] .plano-pagina .lista-cartao .cartao-campo:nth-child(2) { grid-column: 1 / -1; }
+
+.plano-form { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.plano-form p { margin: 0; }
+.plano-grupo { border: 0; margin: 0; padding: 0; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.plano-grupo > legend { padding: 0; margin-bottom: 8px; font-size: 13px; font-weight: 600; }
+.plano-ciclo { flex-direction: row; flex-wrap: wrap; }
+.plano-ciclo > label { flex: 1 1 8em; }
+.plano-opcao { display: flex; align-items: flex-start; gap: 10px; min-height: 44px; padding: 10px 12px; border: 1px solid var(--border-strong); border-radius: var(--radius); background: var(--surface); cursor: pointer; }
+.plano-opcao:has(input:checked) { border-color: var(--accent); background: var(--accent-bg); }
+.plano-opcao:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
+.plano-opcao:has(input:disabled) { cursor: default; color: var(--text-2); }
+.plano-opcao input { margin-top: 2px; --caixa: 18px; }
+.plano-opcao > span { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; overflow-wrap: anywhere; }
+.plano-opcao small { font-size: 12.5px; color: var(--text-2); }
+.plano-nota { font-size: 13px; color: var(--text-2); overflow-wrap: anywhere; }
+.plano-perdas { border-top: 1px solid var(--border); padding-top: 8px; font-size: 13.5px; }
+.plano-perdas ul { margin: 4px 0; padding-left: 18px; }
+.plano-perdas small { color: var(--text-2); }
+.plano-termos { display: flex; flex-direction: column; gap: 8px; }
+.plano-termos summary { min-height: 44px; display: flex; align-items: center; color: var(--accent-text); font-weight: 600; cursor: pointer; }
+.plano-documento { max-height: 40vh; overflow: auto; overscroll-behavior: contain; white-space: pre-wrap; overflow-wrap: anywhere; border: 1px solid var(--border); border-radius: var(--radius); padding: 10px; font-size: 13px; }
